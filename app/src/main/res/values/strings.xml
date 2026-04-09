@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">DailyJournal - Catatan Harian Pribadi</string>
+    <string name="add_entry">Tambah Entri</string>
+    <string name="journal_title_hint">Judul Jurnal</string>
+    <string name="journal_content_hint">Tulis ceritamu di sini...</string>
+    <string name="save_journal">Simpan Jurnal</string>
+    <string name="settings_profile">Pengaturan Profil</string>
+    <string name="user_name_hint">Nama Pengguna</string>
+    <string name="appearance">Tampilan</string>
+    <string name="dark_mode">Mode Gelap</string>
+    <string name="save_changes">Simpan Perubahan</string>
+    <string name="welcome_message">Selamat Datang di DailyJournal!</string>
+    <string name="setup_name_hint">Masukkan Nama Anda</string>
+    <string name="start_writing">Mulai Menulis</string>
+    <string name="settings">Pengaturan</string>
+    <string name="search_hint">Cari jurnal...</string>
+    <string name="reminder_label">Aktifkan Pengingat Harian</string>
+    <string name="notification_label">Notifikasi</string>
+    <string name="empty_error">Judul dan isi tidak boleh kosong</string>
+    <string name="saved_success">Jurnal disimpan!</string>
+    <string name="setup_error">Silakan masukkan nama Anda</string>
+</resources>
